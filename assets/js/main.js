@@ -5,7 +5,7 @@
   'use strict';
 
   /* ---- CONFIG: change these two lines when you go live ---- */
-  var WA_NUMBER = '919876543210';        // WhatsApp number, country code, no '+'
+  var WA_NUMBER = '919355993877';        // WhatsApp number, country code, no '+'
   var SHOP_NAME = 'JaatPrints';
 
   var INR = function (n) {

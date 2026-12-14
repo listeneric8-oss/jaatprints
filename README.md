@@ -53,12 +53,15 @@ cPanel hosting.
 
 ## Before you go live — change these
 
-Everything below is placeholder content. Search and replace.
+The contact number is **real and live**: +91 93559 93877 (Prashant Jaat). It is
+set in `assets/js/main.js` (`WA_NUMBER`, country code, no `+`) and in `index.html`
+as the `tel:` links, the visible text, and `telephone` in the JSON-LD. Change it in
+all four places or the WhatsApp buttons and the phone links will disagree.
+
+Everything below is still placeholder content. Search and replace.
 
 | What | Where | Current placeholder |
 |---|---|---|
-| WhatsApp number | `assets/js/main.js`, line ~9 (`WA_NUMBER`) | `919876543210` |
-| Phone number | `index.html` — 4 places (`tel:` links + visible text) | `+91 98765 43210` |
 | Email | `index.html` — 2 places | `hello@jaatprints.in` |
 | Shop address | `index.html` — footer, contact block, and the JSON-LD in `<head>` | Plot 14, Rohtak Road, Bahadurgarh |
 | Domain | `index.html` — `<link rel="canonical">`, `og:*`, JSON-LD `url` | `https://jaatprints.in/` |
