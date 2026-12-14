@@ -63,7 +63,7 @@ Everything below is still placeholder content. Search and replace.
 | What | Where | Current placeholder |
 |---|---|---|
 | Email | `index.html` — 2 places | `hello@jaatprints.in` |
-| Shop address | `index.html` — footer, contact block, and the JSON-LD in `<head>` | Plot 14, Rohtak Road, Bahadurgarh |
+| Postal code | `index.html` — JSON-LD `address` (key omitted until confirmed) | **missing** |
 | Domain | `index.html` — `<link rel="canonical">`, `og:*`, JSON-LD `url` | `https://jaatprints.in/` |
 | Testimonials | `index.html` — `#voices` section | 4 invented customers |
 | Stats (12 yrs / 4,200 jobs) | `index.html` — `.stats` block, `data-count` + visible text | invented |
