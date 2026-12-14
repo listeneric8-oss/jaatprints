@@ -25,10 +25,29 @@ cd jaatprints && python3 -m http.server 4173
 
 Then open <http://localhost:4173>. Any static server works — it is plain HTML.
 
-## Deploy
+## Deploy (Vercel)
 
-Upload the `jaatprints/` folder to any static host (Netlify, Vercel, Cloudflare
-Pages, GitHub Pages, or ordinary cPanel hosting). There is nothing to compile.
+This repo is the deploy root — `index.html` sits at the top level, so there is
+nothing to compile.
+
+In Vercel, **Add New → Project → import this GitHub repo**, then:
+
+| Setting | Value |
+|---|---|
+| Framework Preset | **Other** |
+| Root Directory | `./` |
+| Build Command | *leave empty* |
+| Output Directory | *leave empty* |
+| Install Command | *leave empty* |
+
+Every push to `main` redeploys. Pull requests get their own preview URL.
+
+`vercel.json` sets a one-day browser cache on `/assets/*`. Image filenames are
+not content-hashed, so do not raise that to a year — a replaced photo would stay
+stale in visitors' browsers.
+
+It also works unchanged on Netlify, Cloudflare Pages, GitHub Pages or plain
+cPanel hosting.
 
 ---
 
